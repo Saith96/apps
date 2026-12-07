@@ -49,6 +49,25 @@
   <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
   including the Limited Use requirements.</p>
 
+  <h2 id="socialhub">SocialHub</h2>
+  <p><a href="socialhub.html">SocialHub</a> is our internal Mac app for publishing to, and reading the numbers of, our own
+  apps' social media accounts (Instagram through Meta's official API, TikTok through TikTok's official API). It is not offered
+  to the public: the only accounts connected to it are the ones we own and run for our apps.</p>
+  <ul>
+    <li><strong>What it can access:</strong> when one of our TikTok accounts connects it, TikTok asks for the scopes shown on
+      the consent screen: basic profile information (<code>user.info.basic</code>, <code>user.info.profile</code>), profile
+      counts (<code>user.info.stats</code>), the account's own videos and their counts (<code>video.list</code>), and
+      permission to upload and publish videos to that account (<code>video.upload</code>, <code>video.publish</code>).</li>
+    <li><strong>How it is used:</strong> only to publish the videos we create for that account, at the time we choose, and to
+      show that account's followers, views, likes, comments and shares in our own reports. Nothing is posted without being
+      queued by us for that specific account.</li>
+    <li><strong>Storage:</strong> access tokens and report figures are stored only on our own Mac, in files readable only by our
+      user account. They are not sold, shared, or used for advertising or profiling, and no other people's data is collected.</li>
+    <li><strong>Removing access:</strong> an account owner can disconnect SocialHub at any time in the TikTok app under
+      Settings and privacy → Security → Apps and services (or Manage app permissions), and in Instagram/Meta under
+      Business Integrations. We delete the stored token for an account as soon as it is disconnected or on request.</li>
+  </ul>
+
   <hr>
   <p>Questions: <a href="mailto:saithdevelopments@gmail.com">saithdevelopments@gmail.com</a></p>
 </main>

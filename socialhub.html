@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SocialHub · Saith Developments</title>
+<meta name="description" content="SocialHub is Saith Developments' internal tool for publishing to and reporting on its own apps' Instagram and TikTok accounts.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+  :root { --bg: #faf8f4; --text: #1d1b18; --muted: #6b665e; --line: #e7e2d9; --accent: #2f5bd3; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #141311; --text: #f1eee8; --muted: #a49e93; --line: #2e2c28; --accent: #8ea8ff; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 16px 64px; }
+  h1 { font-size: 1.8rem; margin: 0 0 4px; }
+  h2 { font-size: 1.1rem; margin: 32px 0 8px; }
+  .muted { color: var(--muted); }
+  a { color: var(--accent); }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 32px 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>SocialHub</h1>
+  <p class="muted">An internal tool by Saith Developments</p>
+
+  <p>SocialHub is the Mac app we use to run the Instagram and TikTok accounts of <a href="./">our own apps and games</a>
+  from one place. It is not a public product: only accounts we own are connected to it.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li><strong>Publish:</strong> we queue a finished video for one of our accounts, with its caption and time. At that time
+      SocialHub uploads it through the platform's official API (Meta's Instagram Graph API, TikTok's Content Posting API).
+      Before each TikTok post it shows the connected account's name and avatar, and we choose the privacy level, comment,
+      Duet and Stitch settings and the commercial content disclosure ourselves.</li>
+    <li><strong>Report:</strong> it reads each account's followers and its own posts' views, likes, comments and shares, and
+      shows them as charts so we can see what works.</li>
+  </ul>
+
+  <h2>Accounts</h2>
+  <p>Each of our accounts connects once with the platform's own sign-in and consent screen, and can be disconnected at any
+  time from the platform's settings. SocialHub never asks for passwords.</p>
+
+  <p><a href="privacy.html#socialhub">Privacy</a> · <a href="terms.html">Terms</a></p>
+
+  <hr>
+  <p>Questions: <a href="mailto:saithdevelopments@gmail.com">saithdevelopments@gmail.com</a></p>
+</main>
+</body>
+</html>
